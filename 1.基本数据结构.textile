@@ -6,3 +6,5 @@ Java工具包提供了强大的数据结构。在Java中的数据结构主要包
 字典（Dictionary）
 哈希表（Hashtable）
 属性（Properties）
+
+https://www.runoob.com/java/java-data-structures.html
