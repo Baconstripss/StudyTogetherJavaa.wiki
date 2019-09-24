@@ -1,1 +1,5 @@
 Welcome to the StudyTogether wiki!
+
+java 中文博客：https://www.cnblogs.com/adamjwh/category/1200776.html
+
+java doc ： https://docs.oracle.com/javase/tutorial/collections/index.html
